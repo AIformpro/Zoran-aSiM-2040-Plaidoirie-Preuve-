@@ -1,0 +1,9 @@
+policy: "PixelDuVivant@v1"
+rules:
+  - "NPV>=0 obligatoire; sinon Feu ORANGE (≤12 mois) avec garanties"
+  - "Aucune action irréversible sans plan de sortie horodaté"
+  - "JusticeΔ>=0.9 pour décisions VERT à grand impact"
+guardrails:
+  - "Respect TOS/robots.txt, RGPD/équivalents"
+  - "Transparence: provenance, journaux signés, audits"
+zgs: "⟦ZGS:v1|NPV|PIXEL|REV⟧"

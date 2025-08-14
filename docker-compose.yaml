@@ -1,0 +1,9 @@
+version: "3.9"
+services:
+  zconsole:
+    image: nginx:alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - ./console_mock:/usr/share/nginx/html:ro
+      - ./datasets:/usr/share/nginx/html/datasets:ro
